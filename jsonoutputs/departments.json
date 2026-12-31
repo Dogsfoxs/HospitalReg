@@ -1,0 +1,74 @@
+[
+  {
+    "Ad": "Pediatriya",
+    "Hekimler": [
+      {
+        "Adi": "Hesen",
+        "Soyadi": "Eliyev",
+        "IsTecrubesi": 10,
+        "Id": "f78579bf-4288-4033-8a18-ce3bb2b16c42"
+      },
+      {
+        "Adi": "Aysel",
+        "Soyadi": "Memmedova",
+        "IsTecrubesi": 7,
+        "Id": "3a14888e-6a73-45b7-87fa-ca6eea2d8dc2"
+      },
+      {
+        "Adi": "Kamran",
+        "Soyadi": "Hesenov",
+        "IsTecrubesi": 12,
+        "Id": "16af48c2-0a57-47b7-a163-0fd3d7403f98"
+      }
+    ],
+    "Id": "b4071545-4581-4691-918b-381a516de8b9"
+  },
+  {
+    "Ad": "Travmatologiya",
+    "Hekimler": [
+      {
+        "Adi": "Orxan",
+        "Soyadi": "Quliyev",
+        "IsTecrubesi": 9,
+        "Id": "ea64fe93-01cc-4aad-97fb-15942993c167"
+      },
+      {
+        "Adi": "Nigar",
+        "Soyadi": "Sadiqova",
+        "IsTecrubesi": 6,
+        "Id": "4bff347b-dc8b-4b4c-bf2c-6d162f0c89c9"
+      }
+    ],
+    "Id": "9e5c8e5a-2deb-4aeb-bee0-46fe6bc67309"
+  },
+  {
+    "Ad": "Stamotologiya",
+    "Hekimler": [
+      {
+        "Adi": "Elvin",
+        "Soyadi": "Kerimov",
+        "IsTecrubesi": 8,
+        "Id": "14152499-02f3-4f0d-a39b-106bd2f85717"
+      },
+      {
+        "Adi": "Leman",
+        "Soyadi": "Rzayeva",
+        "IsTecrubesi": 5,
+        "Id": "3a250eee-78cb-44ec-aa7c-ed220aa61adb"
+      },
+      {
+        "Adi": "Tural",
+        "Soyadi": "Abbasov",
+        "IsTecrubesi": 11,
+        "Id": "693965f7-6457-4e6b-9b86-d9fa78580223"
+      },
+      {
+        "Adi": "Sevinc",
+        "Soyadi": "Babayeva",
+        "IsTecrubesi": 4,
+        "Id": "43cff03d-576a-4f10-a10d-461d36314f2f"
+      }
+    ],
+    "Id": "7d9033db-5a53-4a0b-8bd8-65daf1e88d03"
+  }
+]

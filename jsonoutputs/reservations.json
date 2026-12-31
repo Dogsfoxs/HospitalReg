@@ -1,0 +1,17 @@
+[
+  {
+    "Tarix": "2026-12-30",
+    "Saat": "12:00-14:00",
+    "SobeAdi": "Travmatologiya",
+    "DoctorId": "4bff347b-dc8b-4b4c-bf2c-6d162f0c89c9",
+    "HekimAdi": "Nigar Sadiqova",
+    "User": {
+      "Ad": "eli",
+      "Soyad": "veli",
+      "Email": "pir",
+      "Telefon": "23",
+      "Id": "60a8603b-376f-4ff6-a54e-8c19cb0b7714"
+    },
+    "Id": "39b95b44-94a1-4a76-b611-ace24c1e7b31"
+  }
+]
